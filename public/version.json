@@ -1,0 +1,9 @@
+
+{
+  "latestVersion": "1.2.1",
+  "versionCode": 4,
+  "releaseDate": "2026-11-27",
+  "releaseNotes": "Public update repository integration, Android edge-to-edge immersive display, offline User Manual, automatic update notifications, and photo upload compatibility improvements.",
+  "apkUrl": "https://github.com/lifehackz02/JS-FUEL-DISTRIBUTORS-UPDATES/releases/download/v1.2.1/JSFUEL.v1.2.1.apk",
+  "forceUpdate": false
+}
