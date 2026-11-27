@@ -1,9 +1,8 @@
 
 {
-  "latestVersion": "1.2.1",
-  "versionCode": 4,
+  "latestVersion": "5.1.0",
+  "versionCode": 10,
   "releaseDate": "2026-11-27",
-  "releaseNotes": "TEST ONLY: Verifying automatic update notifications.",
-  "apkUrl": "https://github.com/lifehackz02/JS-FUEL-DISTRIBUTORS-UPDATES/releases/download/v1.2.1/JSFUEL.v1.2.1.apk",
-  "forceUpdate": false
+  "forceUpdate": false,
+  "apkUrl": "https://github.com/lifehackz02/Dipping-Collage/releases/download/v5.1.0/JS-FUEL-DISTRIBUTORS-CORP-v5.1.0-build10-RELEASE.apk"
 }
